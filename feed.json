@@ -1,5 +1,244 @@
 [
   {
+    "title": "Strange <b>haptic feedback</b> when receiving messages inside an active iMessage conversation",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/iOS27/comments/1ydzweh/iphone_18_pro_strange_haptic_feedback_when/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw05hi0AigfQUv_fc0QmlGzW",
+    "date": "2026-12-06T03:44:41",
+    "source": "reddit",
+    "description": "Has anyone else noticed strange haptic feedback ... Regular notification vibrations, keyboard haptics and all other system haptics feel perfectly normal ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "Users report experiencing abnormal tactile feedback specifically when receiving incoming messages inside an active iMessage conversation. Standard notification vibrations, keyboard feedback, and other system-level haptic cues continue to function normally.",
+    "keywords": [
+      "iphone",
+      "messages",
+      "ios",
+      "notifications"
+    ],
+    "relevance_level": "low"
+  },
+  {
+    "title": "A Sensor-Based <b>Haptic Feedback</b> System for Real-Time Monitoring of Cervical Posture ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.medrxiv.org/content/10.64898/2026.12.05.26369620v1&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw3mOD_kqW2LJ8Ugq5k18oCY",
+    "date": "2026-12-06T03:39:03",
+    "source": "medrxiv",
+    "description": "To provide feedback on neck posture, we added a 3-axis haptic feedback system using three vibration motors corresponding to the three rotational axes.",
+    "feed_source": "Google Alerts",
+    "ai_summary": "A 3-axis feedback setup utilizes three vibration motors corresponding to individual rotational axes to monitor cervical posture in real time. The sensor-integrated system delivers multi-axis physical alerts to guide and correct neck alignment.",
+    "keywords": [
+      "wearable",
+      "sensors",
+      "motors",
+      "healthcare"
+    ],
+    "relevance_level": "mid"
+  },
+  {
+    "title": "Safety-Critical Bilateral Teleoperation for Omnidirectional Aerial Manipulation Using Force ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://ieeexplore.ieee.org/document/11777520/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw0KwYqbECPTDso12LnE9Nna",
+    "date": "2026-12-06T01:56:06",
+    "source": "ieeexplore",
+    "description": "By actual experiments with a hexarotor-based omnidirectional aerial manipulator, we demonstrate that the proposed method avoids haptic feedback during ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "A safety-critical bilateral teleoperation system utilizes force feedback for omnidirectional aerial manipulation. Experimental evaluations on a hexarotor-based platform show that the control framework selectively regulates force feedback during operations to preserve stability and ensure safety.",
+    "keywords": [
+      "teleoperation",
+      "robotics",
+      "safety",
+      "force"
+    ],
+    "relevance_level": "mid"
+  },
+  {
+    "title": "9to5Mac: iOS 27 lets alarms get loud without taking your ringtone with them - Digg",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://digg.com/tech/2i87yy43&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1TnTzJntsBdGdcG-oP7-2b",
+    "date": "2026-12-06T00:07:30",
+    "source": "digg",
+    "description": "To give alarms their own volume, 9to5Mac says to open Settings → Sounds & Haptics and turn off “Match Ringtone Volume” under Alarms and Timers. A ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "The iOS Sounds & Haptics settings menu allows users to manage independent volume and alert behavior for alarms and timers. Disabling the \"Match Ringtone Volume\" toggle within this interface decouples alarm intensity from standard ringtone and notification alerts.",
+    "keywords": [
+      "iphone",
+      "ios",
+      "smartphone",
+      "alarms"
+    ],
+    "relevance_level": "low"
+  },
+  {
+    "title": "PlayStation 5 DualSense Controller - IGN Adria",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://adria.ign.com/sl/playstation-5-dualsense-controller&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1ygFZ8Z9co3aVKRvNH37Cy",
+    "date": "2026-12-05T21:14:44",
+    "source": "adria",
+    "description": "With incredible tactile feedback and a refined shape, the DualSense makes the PS5 feel like a next-gen experience.",
+    "feed_source": "Google Alerts",
+    "ai_summary": "The PlayStation 5 DualSense controller incorporates advanced touch feedback integrated alongside an updated ergonomic form. This system delivers high-fidelity physical sensations designed to create a next-generation gameplay experience.",
+    "keywords": [
+      "dualsense",
+      "ps5",
+      "controller",
+      "gaming"
+    ],
+    "relevance_level": "high"
+  },
+  {
+    "title": "HaptiChi - Audio to <b>Haptics</b> - ດາວໂຫຼດ ແລະ ຕິດຕັ້ງໃນ Windows - Microsoft Store",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://apps.microsoft.com/detail/9p57gm449kqd%3Fhl%3Dlo-LA%26gl%3DJP&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1kFx2uEPt9FgMxNw1hmtAC",
+    "date": "2026-12-05T20:52:08",
+    "source": "apps",
+    "description": "5. Turn on \"Audio Haptics \", then play any game, music or video - the controller vibrates in time with the sound. Use the Sensitivity and Strength ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "HaptiChi converts audio from games, music, and videos into synchronized tactile feedback on connected controllers. The software enables users to fine-tune the tactile response using adjustable sensitivity and strength controls.",
+    "keywords": [
+      "haptichi",
+      "controller",
+      "windows",
+      "audio"
+    ],
+    "relevance_level": "high"
+  },
+  {
+    "title": "Review finds visual assistive tools lack safety prioritization and reliability cues",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://bioengineer.org/review-finds-visual-assistive-tools-lack-safety-prioritization-and-reliability-cues/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw3k2SGclDDkxqXeHrJA1rHv",
+    "date": "2026-12-05T20:36:22",
+    "source": "bioengineer",
+    "description": "... haptics with continuous, low-latency spatial and heading guidance. ... Keywords: visual impairment, assistive navigation, multimodal interfaces, human- ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "Continuous, low-latency spatial and heading guidance is essential for navigation systems supporting individuals with visual impairments. Current assistive tools require improved safety prioritization and reliability signaling within multimodal and touch-based feedback interfaces.",
+    "keywords": [
+      "interface",
+      "navigation",
+      "accessibility",
+      "guidance"
+    ],
+    "relevance_level": "mid"
+  },
+  {
+    "title": "iPhone 14 Plus - Changing your default notification, sound, and haptic settings - Fido",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fido.ca/support/device-guides/en/fido/tutorial/iphone-14-plus/latest/feature_settings_default-changing-your-default-notification-sound-and-haptic-settings&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw09DHM6E6i9YXKt61oYhkCc",
+    "date": "2026-12-05T20:15:54",
+    "source": "fido",
+    "description": "From the Settings app, scroll to and tap Sounds & Haptics . 1 of 4 ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "The iPhone 14 Plus allows users to manage and customize tactile feedback for incoming alerts through the dedicated Sounds & Haptics menu in the Settings application. Users can modify default notification responses and system feedback behaviors directly within these system controls.",
+    "keywords": [
+      "iphone",
+      "ios",
+      "smartphone",
+      "notifications"
+    ],
+    "relevance_level": "low"
+  },
+  {
+    "title": "PS Plus gâte les joueurs de ce jeu de survie avec 6 récompenses gratuites à récupérer au plus vite",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.lacremedugaming.fr/consoles/playstation/playstation-plus/ps-plus-gate-les-joueurs-de-ce-jeu-de-survie-avec-6-recompenses-gratuites-a-recuperer-au-plus-vite-236988.html&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw0gvl1KIZxGvmEIgmyMJDfY",
+    "date": "2026-12-05T19:40:51",
+    "source": "lacremedugaming",
+    "description": "Côté équipement, le pack ajoute le skin de couteau Haptic Feedback , réservé à votre arme de survie de base. Deux vestes viennent compléter la ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "A PlayStation Plus reward pack features an in-game cosmetic knife skin named \"Haptic Feedback\" for a survival title's base weapon. No functional tactile hardware or technology implementation is detailed beyond the cosmetic item's naming.",
+    "keywords": [
+      "console",
+      "gaming"
+    ],
+    "relevance_level": "low"
+  },
+  {
+    "title": "From simulation to embodied learning: Interaction, <b>haptics</b>, and objective performance ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sciencedirect.com/science/article/pii/S1471595326003288&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1T2NsCmSD_IWKRO4M6hNSq",
+    "date": "2026-12-05T19:32:54",
+    "source": "sciencedirect",
+    "description": "... Haptics : No technology-generated haptic feedback . ... Haptics : Natural tactile feedback from physical mannequins; no digital haptic device ...",
+    "feed_source": "Google Alerts",
+    "ai_summary": "The study examines learning environments that contrast the lack of technology-generated haptic feedback with natural tactile feedback provided by physical mannequins. Training evaluations rely entirely on physical touch interaction without the implementation of digital haptic devices.",
+    "keywords": [
+      "simulation",
+      "embodiment",
+      "training",
+      "performance"
+    ],
+    "relevance_level": "low"
+  },
+  {
+    "title": "Enhanced <b>Haptic Feedback</b> aka Vibration (Designed for Xbox One and Series Controller) at ...",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nexusmods.com/madmax/mods/236&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1rezUJz4A69Ix3plOB1Oyv",
+    "date": "2026-12-05T19:24:03",
+    "source": "nexusmods",
+    "description": "Independent intensity controls for native and custom haptics . Haptic arbitration, prioritization and motor ownership. Dedicated impulse trigger ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "mid"
+  },
+  {
+    "title": "SCUF Omega – Adding <b>haptic feedback</b> : r/scufgaming - Reddit",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/scufgaming/comments/1ydmxql/scuf_omega_adding_haptic_feedback/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw29PHiVp9hoz2gZplIesKm-",
+    "date": "2026-12-05T17:52:15",
+    "source": "reddit",
+    "description": "I'm planning to order a SCUF Omega and would like to try adding vibration motors for haptic feedback . Has anyone already tried this?",
+    "feed_source": "Google Alerts",
+    "relevance_level": "mid"
+  },
+  {
+    "title": "Wine-Staging 12.0-RC1 Released With Fix For DualSense Controllers - Phoronix",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.phoronix.com/news/Wine-Staging-12.0-RC1&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw3uJm_PoxLwWN0GHchS12Nt",
+    "date": "2026-12-05T15:48:41",
+    "source": "phoronix",
+    "description": "This March 2026 bug report noted that the DUalSense speaker and haptics have regressed since Wine 11.4. Older releases had worked fine. After nine ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
+    "title": "User-interface for teleoperation with mixed-signal <b>haptic feedback</b> (IROS 2017) | paperlist.ai",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://paperlist.ai/zh/conferences/papers/167502&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1QpG1I-Ze4_T_llrNRJI0d",
+    "date": "2026-12-05T15:46:01",
+    "source": "paperlist",
+    "description": "Haptic feedback for minimally invasive surgery is a widely debated ... tactile feedback in a teleoperation system with a parallel kinematic ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "mid"
+  },
+  {
+    "title": "Anyone faster without <b>haptics</b>? : r/simracing - Reddit",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/simracing/comments/1ydh208/anyone_faster_without_haptics/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw3yPw7QiFFeUL2t0ozne1nW",
+    "date": "2026-12-05T14:42:25",
+    "source": "reddit",
+    "description": "Recently, I have been shifting my rig around and I tried racing without haptics , and was faster to my surprise. ... r/simracing - Is Haptic Feedback ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
+    "title": "Persiapan Menuju PS6? Tambahan Penyimpanan di PlayStation Portal Baru Picu Spekulasi Gamer",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://yoursay.suara.com/hobi/2026/12/05/190500/persiapan-menuju-ps6-tambahan-penyimpanan-di-playstation-portal-baru-picu-spekulasi-gamer&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw0yCHr9k4BhMH3QClT7olcX",
+    "date": "2026-12-05T13:26:49",
+    "source": "yoursay",
+    "description": "Perangkat tersebut tetap menggunakan layar LCD 8 inci dengan resolusi 1080p dan dukungan 60 fps, serta fitur 3D Audio, haptic feedback , dan adaptive ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
+    "title": "You NEED to Try This iPhone Keyboard Setting! - YouTube",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/gmood9KTcqE&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw0Pg9YQKBUYK3AO-m6h1Vi9",
+    "date": "2026-12-05T13:20:38",
+    "source": "youtube",
+    "description": "If you're someone who puts their iPhone on silent the SECOND they get it, like myself, you NEED to try keyboard haptics ! It's such a subtle thing, ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
+    "title": "Nightjar / Razer Kishi V3 Pro <b>Haptics</b> : r/MoonlightStreaming - Reddit",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reddit.com/r/MoonlightStreaming/comments/1ydgf8k/nightjar_razer_kishi_v3_pro_haptics/&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw12MsrnrLH-H7ufs2iIkiZO",
+    "date": "2026-12-05T12:34:51",
+    "source": "reddit",
+    "description": "I'm using a Razer Kishi V3 Pro with an OPPO Pad Mini (ColorOS 17), and I'm trying to get controller vibration ( haptics ) working in Nightjar. I…",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
+    "title": "How To Turn Off Fingerprint Vibration In Itel A100c | Disable Unlock <b>Haptic Feedback</b> 2026",
+    "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dk0F61_ujv2k&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1FVWcg5Tcd14wqHDVzMxu-",
+    "date": "2026-12-05T12:21:01",
+    "source": "youtube",
+    "description": "How To Turn Off Fingerprint Vibration In Itel A100c | Disable Unlock Haptic Feedback ... Haptics & tones (ya Touch vibration) kholein aur wahan se ...",
+    "feed_source": "Google Alerts",
+    "relevance_level": "low"
+  },
+  {
     "title": "Adaptive triggers and <b>haptic feedback</b> in PlayStation Store (PS5, PS4) — PS Deals USA",
     "link": "https://www.google.com/url?rct=j&sa=t&url=https://psdeals.net/us-store/collection/dualsense_features&ct=ga&cd=CAIyGzdkNjYzNDJhNWE4ZjZkY2Q6ZGU6ZW46VVM6TA&usg=AOvVaw1cvHY3hZt4y1c1k_dTjcwt",
     "date": "2026-12-05T02:06:57",
